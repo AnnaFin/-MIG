@@ -1,0 +1,43 @@
+User-agent: *
+Allow: /
+
+# Запрещаем индексацию личных/служебных страниц
+Disallow: /profile/edit
+Disallow: /profile/settings
+Disallow: /messages
+Disallow: /notifications
+Disallow: /cart
+Disallow: /checkout
+Disallow: /payment
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /api/
+Disallow: /auth/
+Disallow: /password-reset
+Disallow: /register
+Disallow: /login
+Disallow: /logout
+
+# Динамические параметры (чтобы избежать дублей)
+Disallow: /*?sort=
+Disallow: /*?filter=
+Disallow: /*?page=
+Disallow: /*?order=
+Disallow: /*?utm_
+Disallow: /*?ref=
+
+# Медиа-файлы, которые не должны быть в поиске (аватары, временные миниатюры)
+Disallow: /uploads/temp/
+Disallow: /uploads/avatars/
+Disallow: /thumbnails/
+
+# Закрываем приватные зины и черновики портфолио
+Disallow: /portfolio/draft/
+Disallow: /zine/draft/
+Disallow: /commissions/draft/
+
+# Sitemap — обязательно указать для полной индексации
+Sitemap: file:///D:/index.html
+
+# Задержка для медленных роботов (опционально)
+Crawl-delay: 2
